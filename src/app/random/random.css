@@ -1,0 +1,17 @@
+#frame {
+    border: 1px solid #351748;
+    padding: 20px;
+    margin: 20px;
+}
+
+#frame > button {
+    margin: 5px 10px;
+}
+
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
